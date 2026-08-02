@@ -1,1 +1,2 @@
-A dummy text file for the s3 object
+A dummy file
+S3 keeps multiple versions like we make changes in git. we can always roll back to previous one
